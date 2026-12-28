@@ -2,3 +2,5 @@
 <br><p align="center">${\textsf{\color{#e7cfff}୨୧ —}}$ ${\textsf{\color{#fff5cf}XANDER / GLISTEN}}$ ${\textsf{\color{#e7cfff}𓂅}}$   ${\textsf{\color{#fff5cf}17}}$
 <br><p align="center">${\textsf{\color{#fff5cf}HE}}$ ${\textsf{\color{#e7cfff}+}}$ ${\textsf{\color{#fff5cf}HIM}}$ ${\textsf{\color{#e7cfff}♡ֺּׅ𓏽⑅}}$
 <br><p align="center">${\textsf{\color{#e7cfff}𓎢𓎟𓎡}}$ ${\textsf{\color{#fff5cf}QUEER UNLABLED, TRANS FTM}}$ ${\textsf{\color{#e7cfff}₊˚}}$
+<br><p align="center">${\textsf{\color{#ffcff1}⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹}}$
+<br><p align="center">${\textsf{\color{#e7cfff}boxten's angel , bunny irl}}$ ${\textsf{\color{#fff5cf}ଘ(੭ˊ꒳​ˋ)੭✧}}$ ${\textsf{\color{#e7cfff}doubles hvy dni}}$
