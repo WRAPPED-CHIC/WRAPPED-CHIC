@@ -3,4 +3,4 @@
 <br><p align="center">${\textsf{\color{#fff5cf}HE}}$ ${\textsf{\color{#e7cfff}+}}$ ${\textsf{\color{#fff5cf}HIM}}$ ${\textsf{\color{#e7cfff}♡ֺּׅ𓏽⑅}}$
 <br><p align="center">${\textsf{\color{#e7cfff}𓎢𓎟𓎡}}$ ${\textsf{\color{#fff5cf}QUEER UNLABLED, TRANS FTM}}$ ${\textsf{\color{#e7cfff}₊˚}}$
 <br><p align="center">${\textsf{\color{#ffe6f8}⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹}}$
-<br><p align="center">${\textsf{\color{#e7cfff}boxten's angel , bunny irl}}$ ${\textsf{\color{#fff5cf}ଘ(੭ˊ꒳​ˋ)੭✧}}$ ${\textsf{\color{#e7cfff}doubles hvy dni}}$
+<br><p align="center">${\textsf{\color{#fff5cf}་༘࿐⊹}}$ ${\textsf{\color{#e7cfff}boxten's angel , bunny irl}}$ ${\textsf{\color{#fff5cf}ଘ(੭ˊ꒳​ˋ)੭✧}}$ ${\textsf{\color{#e7cfff}doubles hvy dni}}$
